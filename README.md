@@ -3,7 +3,7 @@
 2.	It grabs a thumbnail for each clip (this may briefly move the playhead).
 3.	It calculates a color histogram for each clip.
 4.	It clusters the clips based on visual similarity.
-5.	It attempts to assign assign a **Clip Color** (e.g., Orange, Blue) to visually group the clips in the timeline.
+5.	It assigns a **Clip Color** (e.g., Orange, Blue) to visually group the clips in the timeline.
 This plugin (script) automatically analyzes the clips in your current timeline and groups similar-looking ones together.
 ## Requirements
 - **DaVinci Resolve Studio** (Free version might work, but Studio has full scripting support).
